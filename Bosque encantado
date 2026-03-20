@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-ind<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>2026031822424462O576</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260318224244HBDLWX</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Nuestra aventura en el Bosque Encantado 4D</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>revista digital, primaria, creatividad, Canva, Bosque Encantado</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Carmen María Moreno Santiago</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto digital para que el alumnado de primaria cree una revista interactiva sobre el viaje al Bosque Encantado 4D.
+Los alumnos organizarán información, redactarán itinerarios, crearán mapas, fotos, collages y mini-reportajes, e incluirán vocabulario en inglés.
+El proyecto fomenta creatividad, competencias digitales, lingüísticas y trabajo colaborativo, y sirve de referencia para otros docentes.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1773869895319</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>4c8f7da0-0160-45c8-a059-7cbfb4c61098</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Introducción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>4c8f7da0-0160-45c8-a059-7cbfb4c61098</odePageId>
+      <odeBlockId>block-1773866449443-e6gposwyo</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>4c8f7da0-0160-45c8-a059-7cbfb4c61098</odePageId>
+          <odeBlockId>block-1773866449443-e6gposwyo</odeBlockId>
+          <odeIdeviceId>idevice-1773866449440-h1upz8wnb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>🌳 ¡Bienvenidos a Nuestra Aventura en el Bosque Encantado 4D!  </p>
+<p>En este proyecto te convertirás en un auténtico explorador digital 🧭✨.  <br />Tu misión será crear una **revista digital interactiva** sobre nuestro viaje al Bosque Encantado 4D.  </p>
+<p>Objetivos:  <br />- Desarrollar creatividad y habilidades digitales.  <br />- Trabajar contenidos de lengua, matemáticas e inglés de forma divertida.  <br />- Fomentar la autonomía y el trabajo en equipo.  </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773866449440-h1upz8wnb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>🌳 ¡Bienvenidos a Nuestra Aventura en el Bosque Encantado 4D!  </p>\n<p>En este proyecto te convertirás en un auténtico explorador digital 🧭✨.  <br />Tu misión será crear una **revista digital interactiva** sobre nuestro viaje al Bosque Encantado 4D.  </p>\n<p>Objetivos:  <br />- Desarrollar creatividad y habilidades digitales.  <br />- Trabajar contenidos de lengua, matemáticas e inglés de forma divertida.  <br />- Fomentar la autonomía y el trabajo en equipo.  </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>4c8f7da0-0160-45c8-a059-7cbfb4c61098</odePageId>
+      <odeBlockId>block-1773866509529-5yqe05052</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>suitcase</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>4c8f7da0-0160-45c8-a059-7cbfb4c61098</odePageId>
+          <odeBlockId>block-1773866509529-5yqe05052</odeBlockId>
+          <odeIdeviceId>idevice-1773866509525-vgxapztuy</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1773866509525-vgxapztuy" title="" href="{{context_path}}/content/resources/bosquepixabay.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/bosquepixabay.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773866509525-vgxapztuy","img_0":{"img":"{{context_path}}/content/resources/bosquepixabay.jpg","thumbnail":"{{context_path}}/content/resources/bosquepixabay.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1773866596814-ckftbn0z4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Seguridad y uso responsable de internet</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad y uso responsable de internet</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1773866596814-ckftbn0z4</odePageId>
+      <odeBlockId>block-1773866951853-fmzb2ouzv</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1773866596814-ckftbn0z4</odePageId>
+          <odeBlockId>block-1773866951853-fmzb2ouzv</odeBlockId>
+          <odeIdeviceId>idevice-1773866951852-t006a2i9l</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1773866951852-t006a2i9l" title="" href="{{context_path}}/content/resources/Colorful and White Illustrated Business Timeline Presentation.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Colorful and White Illustrated Business Timeline Presentation.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773866951852-t006a2i9l","img_0":{"img":"{{context_path}}/content/resources/Colorful and White Illustrated Business Timeline Presentation.png","thumbnail":"{{context_path}}/content/resources/Colorful and White Illustrated Business Timeline Presentation.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1773867016854-ujfbu4f8u</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final: Nuestra revista digital</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final: Nuestra revista digital</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1773867016854-ujfbu4f8u</odePageId>
+      <odeBlockId>block-1773867026194-2ghhkvsbz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1773867016854-ujfbu4f8u</odePageId>
+          <odeBlockId>block-1773867026194-2ghhkvsbz</odeBlockId>
+          <odeIdeviceId>idevice-1773867026192-tos39jqku</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>🧩 Reto: Crear una revista digital en Canva llamada "Nuestra aventura en el Bosque Encantado 4D".  </p>
+<p>📖 Tu revista debe incluir:  <br />- Itinerario del viaje (día a día)  <br />- Actividades realizadas  <br />- Menú del viaje  <br />- Mapas o dibujos del lugar  <br />- Curiosidades del Bosque Encantado  <br />- Mini-reportajes, entrevistas inventadas o collages  <br />- Palabras y frases en inglés  </p>
+<p>💻 Herramienta: Canva (fácil, intuitiva y adaptable para primaria)  </p>
+<p>🌟 Objetivos educativos:  <br />- Expresarte creativamente 🎨  <br />- Trabajar en equipo 🤝  <br />- Usar herramientas digitales 💻  <br />- Organizar información 📚</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773867026192-tos39jqku","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>🧩 Reto: Crear una revista digital en Canva llamada \"Nuestra aventura en el Bosque Encantado 4D\".  </p>\n<p>📖 Tu revista debe incluir:  <br />- Itinerario del viaje (día a día)  <br />- Actividades realizadas  <br />- Menú del viaje  <br />- Mapas o dibujos del lugar  <br />- Curiosidades del Bosque Encantado  <br />- Mini-reportajes, entrevistas inventadas o collages  <br />- Palabras y frases en inglés  </p>\n<p>💻 Herramienta: Canva (fácil, intuitiva y adaptable para primaria)  </p>\n<p>🌟 Objetivos educativos:  <br />- Expresarte creativamente 🎨  <br />- Trabajar en equipo 🤝  <br />- Usar herramientas digitales 💻  <br />- Organizar información 📚</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1773867052444-zoi9bgi4l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para aprender y crear</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para aprender y crear</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1773867052444-zoi9bgi4l</odePageId>
+      <odeBlockId>block-1773867064589-h30mx2z7x</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1773867052444-zoi9bgi4l</odePageId>
+          <odeBlockId>block-1773867064589-h30mx2z7x</odeBlockId>
+          <odeIdeviceId>idevice-1773867064587-oy95s7t8a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>📚 Recursos para el alumnado: Padlet<br />Enlace: https://padlet.com/cmorsan359_1/recursos-para-crear-nuestra-revista-digital-del-viaje-zv4otmqzsdjrkwsf  </p>
+<p>🧠 Recursos para docentes: Wakelet<br />Enlace: https://wakelet.com/wake/ah1f_IOtA7lI_aDTUjnoc  </p>
+<p>🔹 Todos los recursos han sido seleccionados y organizados para facilitar el trabajo autónomo y la inspiración de otros docentes.<br />🔹 Formatos variados para atender diversidad y distintos estilos de aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773867064587-oy95s7t8a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>📚 Recursos para el alumnado: Padlet<br />Enlace: https://padlet.com/cmorsan359_1/recursos-para-crear-nuestra-revista-digital-del-viaje-zv4otmqzsdjrkwsf  </p>\n<p>🧠 Recursos para docentes: Wakelet<br />Enlace: https://wakelet.com/wake/ah1f_IOtA7lI_aDTUjnoc  </p>\n<p>🔹 Todos los recursos han sido seleccionados y organizados para facilitar el trabajo autónomo y la inspiración de otros docentes.<br />🔹 Formatos variados para atender diversidad y distintos estilos de aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1773867086180-645pvstyo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de evaluación</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1773867086180-645pvstyo</odePageId>
+      <odeBlockId>block-1773867381620-cqwzb47yg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1773867086180-645pvstyo</odePageId>
+          <odeBlockId>block-1773867381620-cqwzb47yg</odeBlockId>
+          <odeIdeviceId>idevice-1773867381618-dx29gdakq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table style="width: 100%; height: 288px;" border="1">
+<tbody>
+<tr style="height: 57px;">
+<td style="width: 19.9821%; height: 57px;">TAREA</td>
+<td style="width: 19.9821%; height: 57px;">CRITERIO DE<br />EVALUACIÓN</td>
+<td style="width: 19.9821%; height: 57px;">AGRUPAMIENTO</td>
+<td style="width: 19.9821%; height: 57px;">TIEMPO<br />APROXIMADO</td>
+<td style="width: 19.9821%; height: 57px;">HERRAMIENTA QUE SE LE<br />SUGERIRÁ AL ALUMNADO</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9821%; height: 33px;">Crear portada de la revista con título,<br />imagen y fecha</td>
+<td style="width: 19.9821%; height: 33px;">Competencia digital y<br />artística: creatividad,<br />composición y<br />presentación visual<br />adecuada</td>
+<td style="width: 19.9821%; height: 33px;">Individual</td>
+<td style="width: 19.9821%; height: 33px;">30-40 min</td>
+<td style="width: 19.9821%; height: 33px;">Canva</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9821%; height: 33px;">Redactar el itinerario del viaje día a día</td>
+<td style="width: 19.9821%; height: 33px;">Competencia<br />lingüística: claridad en<br />la exposición,<br />coherencia textual y<br />ortografía</td>
+<td style="width: 19.9821%; height: 33px;">Individual o parejas</td>
+<td style="width: 19.9821%; height: 33px;">45 minutos</td>
+<td style="width: 19.9821%; height: 33px;">Canva</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9821%; height: 33px;">Incluir fotos, dibujos o collages de<br />actividades</td>
+<td style="width: 19.9821%; height: 33px;">Competencia artística y<br />digital: uso creativo de<br />imágenes y<br />composición visual</td>
+<td style="width: 19.9821%; height: 33px;">Grupos de 3-4</td>
+<td style="width: 19.9821%; height: 33px;">45 minutos</td>
+<td style="width: 19.9821%; height: 33px;">Canva</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9821%; height: 33px;">Elaborar un mini-reportaje o entrevista<br />inventada</td>
+<td style="width: 19.9821%; height: 33px;">Competencia lingüística<br />y social: expresión<br />escrita, creatividad y<br />empatía al crear<br />personajes o<br />entrevistas</td>
+<td style="width: 19.9821%; height: 33px;">Individual</td>
+<td style="width: 19.9821%; height: 33px;">40 minutos</td>
+<td style="width: 19.9821%; height: 33px;">Canva</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9821%; height: 33px;">Crear mapas ilustrados del Bosque<br />Encantado</td>
+<td style="width: 19.9821%; height: 33px;">Competencia matemática y digital:<br />representación<br />espacial, síntesis de<br />información y<br />presentación visual</td>
+<td style="width: 19.9821%; height: 33px;">Grupos de 2-3</td>
+<td style="width: 19.9821%; height: 33px;">30 minutos</td>
+<td style="width: 19.9821%; height: 33px;">Canva</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9821%; height: 33px;">Añadir vocabulario o frases en inglés<br />relacionadas con las actividades</td>
+<td style="width: 19.9821%; height: 33px;">Competencia en lengua<br />extranjera: correcta<br />utilización del idioma en<br />contexto</td>
+<td style="width: 19.9821%; height: 33px;">Individual</td>
+<td style="width: 19.9821%; height: 33px;">20-30 minutos</td>
+<td style="width: 19.9821%; height: 33px;">Canva</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 19.9821%; height: 33px;">Revisar y editar la revista digital final</td>
+<td style="width: 19.9821%; height: 33px;">Competencia digital,<br />lingüística y de<br />autonomía: corrección<br />de errores, cohesión,<br />autoevaluación y mejora del producto<br />final</td>
+<td style="width: 19.9821%; height: 33px;">Individual o parejas</td>
+<td style="width: 19.9821%; height: 33px;">30 minutos</td>
+<td style="width: 19.9821%; height: 33px;">Canva</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773867381618-dx29gdakq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table style=\"width: 100%; height: 288px;\" border=\"1\">\n<tbody>\n<tr style=\"height: 57px;\">\n<td style=\"width: 19.9821%; height: 57px;\">TAREA</td>\n<td style=\"width: 19.9821%; height: 57px;\">CRITERIO DE<br />EVALUACIÓN</td>\n<td style=\"width: 19.9821%; height: 57px;\">AGRUPAMIENTO</td>\n<td style=\"width: 19.9821%; height: 57px;\">TIEMPO<br />APROXIMADO</td>\n<td style=\"width: 19.9821%; height: 57px;\">HERRAMIENTA QUE SE LE<br />SUGERIRÁ AL ALUMNADO</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9821%; height: 33px;\">Crear portada de la revista con título,<br />imagen y fecha</td>\n<td style=\"width: 19.9821%; height: 33px;\">Competencia digital y<br />artística: creatividad,<br />composición y<br />presentación visual<br />adecuada</td>\n<td style=\"width: 19.9821%; height: 33px;\">Individual</td>\n<td style=\"width: 19.9821%; height: 33px;\">30-40 min</td>\n<td style=\"width: 19.9821%; height: 33px;\">Canva</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9821%; height: 33px;\">Redactar el itinerario del viaje día a día</td>\n<td style=\"width: 19.9821%; height: 33px;\">Competencia<br />lingüística: claridad en<br />la exposición,<br />coherencia textual y<br />ortografía</td>\n<td style=\"width: 19.9821%; height: 33px;\">Individual o parejas</td>\n<td style=\"width: 19.9821%; height: 33px;\">45 minutos</td>\n<td style=\"width: 19.9821%; height: 33px;\">Canva</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9821%; height: 33px;\">Incluir fotos, dibujos o collages de<br />actividades</td>\n<td style=\"width: 19.9821%; height: 33px;\">Competencia artística y<br />digital: uso creativo de<br />imágenes y<br />composición visual</td>\n<td style=\"width: 19.9821%; height: 33px;\">Grupos de 3-4</td>\n<td style=\"width: 19.9821%; height: 33px;\">45 minutos</td>\n<td style=\"width: 19.9821%; height: 33px;\">Canva</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9821%; height: 33px;\">Elaborar un mini-reportaje o entrevista<br />inventada</td>\n<td style=\"width: 19.9821%; height: 33px;\">Competencia lingüística<br />y social: expresión<br />escrita, creatividad y<br />empatía al crear<br />personajes o<br />entrevistas</td>\n<td style=\"width: 19.9821%; height: 33px;\">Individual</td>\n<td style=\"width: 19.9821%; height: 33px;\">40 minutos</td>\n<td style=\"width: 19.9821%; height: 33px;\">Canva</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9821%; height: 33px;\">Crear mapas ilustrados del Bosque<br />Encantado</td>\n<td style=\"width: 19.9821%; height: 33px;\">Competencia matemática y digital:<br />representación<br />espacial, síntesis de<br />información y<br />presentación visual</td>\n<td style=\"width: 19.9821%; height: 33px;\">Grupos de 2-3</td>\n<td style=\"width: 19.9821%; height: 33px;\">30 minutos</td>\n<td style=\"width: 19.9821%; height: 33px;\">Canva</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9821%; height: 33px;\">Añadir vocabulario o frases en inglés<br />relacionadas con las actividades</td>\n<td style=\"width: 19.9821%; height: 33px;\">Competencia en lengua<br />extranjera: correcta<br />utilización del idioma en<br />contexto</td>\n<td style=\"width: 19.9821%; height: 33px;\">Individual</td>\n<td style=\"width: 19.9821%; height: 33px;\">20-30 minutos</td>\n<td style=\"width: 19.9821%; height: 33px;\">Canva</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 19.9821%; height: 33px;\">Revisar y editar la revista digital final</td>\n<td style=\"width: 19.9821%; height: 33px;\">Competencia digital,<br />lingüística y de<br />autonomía: corrección<br />de errores, cohesión,<br />autoevaluación y mejora del producto<br />final</td>\n<td style=\"width: 19.9821%; height: 33px;\">Individual o parejas</td>\n<td style=\"width: 19.9821%; height: 33px;\">30 minutos</td>\n<td style=\"width: 19.9821%; height: 33px;\">Canva</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1773867794072-2ibfwysom</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1773867794072-2ibfwysom</odePageId>
+      <odeBlockId>block-1773867958928-j7nyv6x3s</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1773867794072-2ibfwysom</odePageId>
+          <odeBlockId>block-1773867958928-j7nyv6x3s</odeBlockId>
+          <odeIdeviceId>idevice-1773867958924-ej1h9fvti</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>🟢 SESIÓN 1: Introducción + Tutorial Canva | Grupo clase | 30 min  <br />🟡 SESIÓN 2: Crear portada | Individual | 30-40 min  <br />🔵 SESIÓN 3: Redactar itinerario + mini-reportaje | Individual / parejas | 85 min  <br />🟣 SESIÓN 4: Fotos, dibujos y collages | Grupos 3-4 | 45 min  <br />🟠 SESIÓN 5: Mapas ilustrados | Grupos 2-3 | 30 min  <br />🔷 SESIÓN 6: Vocabulario en inglés + revisión | Individual / parejas | 50-60 min  <br />🔴 SESIÓN 7: Presentación final y entrega | Grupo clase | 30 min  </p>
+<p>🌟 Esta secuencia combina trabajo individual, cooperativo y en grupo, favoreciendo la participación activa y el desarrollo de competencias digitales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773867958924-ej1h9fvti","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>🟢 SESIÓN 1: Introducción + Tutorial Canva | Grupo clase | 30 min  <br />🟡 SESIÓN 2: Crear portada | Individual | 30-40 min  <br />🔵 SESIÓN 3: Redactar itinerario + mini-reportaje | Individual / parejas | 85 min  <br />🟣 SESIÓN 4: Fotos, dibujos y collages | Grupos 3-4 | 45 min  <br />🟠 SESIÓN 5: Mapas ilustrados | Grupos 2-3 | 30 min  <br />🔷 SESIÓN 6: Vocabulario en inglés + revisión | Individual / parejas | 50-60 min  <br />🔴 SESIÓN 7: Presentación final y entrega | Grupo clase | 30 min  </p>\n<p>🌟 Esta secuencia combina trabajo individual, cooperativo y en grupo, favoreciendo la participación activa y el desarrollo de competencias digitales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1773867990340-rwm3cqqj7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación del proyecto</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1773867990340-rwm3cqqj7</odePageId>
+      <odeBlockId>block-1773868365106-fxxro4nit</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1773867990340-rwm3cqqj7</odePageId>
+          <odeBlockId>block-1773868365106-fxxro4nit</odeBlockId>
+          <odeIdeviceId>idevice-1773868365101-b4uz2bwft</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>1. Rúbrica de evaluación del producto final<br />La rúbrica se utilizará al finalizar el proyecto para evaluar la revista digital que el alumnado elaborará con<br />la herramienta Canva.<br />Con este instrumento se valorarán aspectos como la organización de la información, la creatividad del<br />diseño, el uso de imágenes y recursos digitales y la expresión escrita. También permitirá comprobar si el<br />alumnado ha incluido vocabulario o frases en inglés relacionadas con las actividades.<br />Los datos se obtendrán mediante la observación del producto final presentado por el alumnado. Esta<br />información permitirá valorar el nivel alcanzado en el proyecto y ofrecer retroalimentación sobre los<br />aspectos que han realizado correctamente y aquellos que pueden mejorar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773868365101-b4uz2bwft","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>1. Rúbrica de evaluación del producto final<br />La rúbrica se utilizará al finalizar el proyecto para evaluar la revista digital que el alumnado elaborará con<br />la herramienta Canva.<br />Con este instrumento se valorarán aspectos como la organización de la información, la creatividad del<br />diseño, el uso de imágenes y recursos digitales y la expresión escrita. También permitirá comprobar si el<br />alumnado ha incluido vocabulario o frases en inglés relacionadas con las actividades.<br />Los datos se obtendrán mediante la observación del producto final presentado por el alumnado. Esta<br />información permitirá valorar el nivel alcanzado en el proyecto y ofrecer retroalimentación sobre los<br />aspectos que han realizado correctamente y aquellos que pueden mejorar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1773867990340-rwm3cqqj7</odePageId>
+      <odeBlockId>block-1773868390569-3ot4m2sfa</odeBlockId>
+      <blockName>Rúbrica</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1773867990340-rwm3cqqj7</odePageId>
+          <odeBlockId>block-1773868390569-3ot4m2sfa</odeBlockId>
+          <odeIdeviceId>idevice-1773868390563-4qkugfi7w</odeIdeviceId>
+          <odeIdeviceTypeName>rubric</odeIdeviceTypeName>
+          <htmlView><![CDATA[<table class='exe-table'><caption>Rúbrica de ejemplo (4x4)</caption><thead><tr><th>&nbsp;</th><th>Criterio</th><th>Excelente</th><th>Adecuado</th><th>En proceso</th><th>Necesita mejorar</th></tr></thead><tbody><tr><th>Criterios 1</th><td>Organización de la información <span>(2.5)</span></td><td>La información está muy bien organizada y es fácil de comprender <span>(1.75)</span></td><td>La información está bastante clara <span>(1.50)</span></td><td>Hay algunos problemas de organización <span>(1.25)</span></td><td>La información es confusa <span>(0,5)</span></td></tr><tr><th>Criterios 2</th><td>Creatividad y diseño <span>(2.5)</span></td><td>DIseño muy atractivo y original <span>(1.75)</span></td><td>Diseño adecuado <span>(1.50)</span></td><td>Diseño poco variado <span>(1.25)</span></td><td>Diseño muy simple <span>(0,5)</span></td></tr><tr><th>Criterios 3</th><td>Uso de recursos digitales <span>(2.5)</span></td><td>Utiliza imágenes y elementos digitales de forma adecuada <span>(1.75)</span></td><td>Usa algunos recursos digitales <span>(1.50)</span></td><td>Uso limitado de recursos <span>(1.25)</span></td><td>Apenas utiliza recursos digitales <span>(0,5)</span></td></tr><tr><th>Criterios 4</th><td>Expresión escrita <span>(2.5)</span></td><td>No presenta errores <span>(1.75)</span></td><td>Presenta pocos errores <span>(1.50)</span></td><td>Presenta algunos errores <span>(1.25)</span></td><td>Presenta bastantes errores <span>(0,5)</span></td></tr></tbody></table><ul class="exe-rubrics-strings"><li class="activity">Actividad</li><li class="name">Nombre</li><li class="date">Fecha</li><li class="score">Puntuación</li><li class="notes">Notas</li><li class="reset">Reiniciar</li><li class="print">Imprimir</li><li class="apply">Aplicar</li><li class="newWindow">Ventana nueva</li></ul>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1773867990340-rwm3cqqj7</odePageId>
+      <odeBlockId>block-1773868743999-tyroznvl7</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1773867990340-rwm3cqqj7</odePageId>
+          <odeBlockId>block-1773868743999-tyroznvl7</odeBlockId>
+          <odeIdeviceId>idevice-1773868743994-q5la8vo4l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Lista de cotejo del proceso de trabajo</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1773868743994-q5la8vo4l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Lista de cotejo del proceso de trabajo</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1773867990340-rwm3cqqj7</odePageId>
+      <odeBlockId>block-1773868773082-sax6y2n2l</odeBlockId>
+      <blockName>Lista de cotejo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1773867990340-rwm3cqqj7</odePageId>
+          <odeBlockId>block-1773868773082-sax6y2n2l</odeBlockId>
+          <odeIdeviceId>idevice-1773868773077-c77pqj6q7</odeIdeviceId>
+          <odeIdeviceTypeName>checklist</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="listacotejo-IDevice"><div class="listacotejo-instructions CTJ-instructions"><p>Durante el desarrollo de las actividades se utilizará una lista de cotejo basada en la observación directa del<br />alumnado.<br />Este instrumento permitirá comprobar cómo trabaja el alumnado durante las sesiones, teniendo en cuenta<br />aspectos como la participación en las actividades, la colaboración con los compañeros, el uso adecuado de<br />la herramienta digital y la realización de las tareas propuestas.<br />Los datos recogidos mediante esta lista ayudarán a detectar posibles dificultades durante el proceso y<br />permitirán ajustar la ayuda del docente si fuese necesario.</p></div><div class="listacotejo-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%E6%F7%F8%FD%B0%BE%B0%FB%F6%B0%A8%F4%F3%FE%E1%F7%BE%B0%E6%FB%E6%FE%F7%B0%A8%B0%DE%FB%E1%E6%F3%B2%F6%F7%B2%F1%FD%E6%F7%F8%FD%B0%BE%B0%E1%E7%F0%E6%FB%E6%FE%F7%B0%A8%B0%B0%BE%B0%FE%F7%E4%F7%FE%E1%B0%A8%C9%E9%B0%E6%EB%E2%F7%B0%A8%B0%A3%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%DB%FC%F6%FB%F1%F3%F6%FD%E0%F7%E1%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A2%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%C2%F3%E0%E6%FB%F1%FB%E2%F3%B2%F3%F1%E6%FB%E4%F3%FF%F7%FC%E6%F7%B2%F7%FC%B2%FE%F3%E1%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%F7%E1%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A3%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%D1%FD%FE%F3%F0%FD%E0%F3%B2%F1%FD%FC%B2%E1%E7%E1%B2%F1%FD%FF%E2%F3c%F7%E0%FD%E1%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A3%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%C7%E6%FB%FE%FB%E8%F3%B2%D1%F3%FC%E4%F3%B2%F6%F7%B2%F4%FD%E0%FF%F3%B2%F3%F6%F7%F1%E7%F3%F6%F3%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A3%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%B2%FE%F3%E1%B2%E6%F3%E0%F7%F3%E1%B2%E2%E0%FD%E2%E7%F7%E1%E6%F3%E1%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%B0%A3%B0%BE%B0%FC%FB%E4%F7%FE%B0%A8%B0%A2%B0%BE%B0%FB%E6%F7%FF%B0%A8%B0%C0%F7%E1%E2%F7%E6%F3%B2%F3%B2%E1%E7%E1%B2%F1%FD%FF%E2%F3c%F7%E0%FD%E1%B0%BE%B0%E2%FD%FB%FC%E6%E1%B0%A8%B0%B0%EF%CF%BE%B0%FA%F3%E1%DE%FD%F5%FD%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%DE%FD%F5%FD%B0%A8%B0%B0%BE%B0%FA%F3%E1%D1%FD%FF%FF%E7%FC%FB%E6%EB%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D1%FD%FF%FF%E7%FC%FB%E6%EB%B0%A8%B0%B0%BE%B0%FA%F3%E1%D6%F7%F1%FD%E0%F3%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D6%F7%F1%FD%E0%F3%E6%FB%E4%F7%B0%A8%B0%B0%BE%B0%E1%F3%E4%F7%D6%F3%E6%F3%B0%A8%E6%E0%E7%F7%BE%B0%E7%E1%F7%E0%D6%F3%E6%F3%B0%A8%F4%F3%FE%E1%F7%BE%B0%F4%FD%FD%E6%F7%E0%B0%A8%B0%D7%E1%E6%F3%B2%AE%F3%B2%FA%E0%F7%F4%AF%FA%E6%E6%E2%E1%A8%BD%BD%F7%E1%BC%E5%FB%F9%FB%E2%F7%F6%FB%F3%BC%FD%E0%F5%BD%E5%FB%F9%FB%BD%DE%FB%E1%E6%F3%CD%F6%F7%CD%F1%FD%FF%E2%E0%FD%F0%F3%F1%FB%B7%D1%A1%B7%D0%A1%FC%AC%FE%FB%E1%E6%F3%B2%F6%F7%B2%F1%FD%E6%F7%F8%FD%AE%BD%F3%AC%B2%E1%F7%B2%F7%FC%F1%E7%F7%FC%E6%E0%F3%B2%F0%F3%F8%FD%B2%E7%FC%F3%B2%FE%FB%F1%F7%FC%F1%FB%F3%AE%BD%F0%E0%AC%AE%F3%B2%FA%E0%F7%F4%AF%FA%E6%E6%E2%A8%BD%BD%F1%E0%F7%F3%E6%FB%E4%F7%F1%FD%FF%FF%FD%FC%E1%BC%FD%E0%F5%BD%FE%FB%F1%F7%FC%E1%F7%E1%BD%F0%EB%BF%E1%F3%BD%A6%BC%A2%AC%D1%E0%F7%F3%E6%FB%E4%F7%B2%D1%FD%FF%FF%FD%FC%E1%B2%C0%F7%F1%FD%FC%FD%F1%FB%FF%FB%F7%FC%E6%FD%BF%D1%FD%FF%E2%F3%E0%E6%FB%E0%B2%FB%F5%E7%F3%FE%B2%A6%BC%A2%B2%DB%FC%E6%F7%E0%FC%F3%E6%FB%FD%FC%F3%FE%B2%DE%FB%F1%F7%FC%E1%F7%AE%BD%F3%AC%B0%BE%B0%E7%E1%F7%C1%F1%FD%E0%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%D1%FD%FF%E2%FE%FB%E6%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%F6%F3%E1%B0%BE%B0%FF%E1%F5%D6%FD%FC%F7%B0%A8%B0%DA%F7%F1%FA%FD%B0%BE%B0%FF%E1%F5%DB%FC%C2%E0%FD%F5%E0%F7%E1%E1%B0%A8%B0%D7%FC%B2%E2%E0%FD%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C7%FC%E0%F7%F3%FE%FB%E8%F7%F6%B0%A8%B0%C1%FB%FC%B2%F1%FD%FF%E2%FE%F7%E6%F3%E0%B0%BE%B0%FF%E1%F5%E6%F3%E1%F9%DC%E7%FF%F0%F7%E0%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E6%F3%E0%F7%F3%E1%B0%BE%B0%FF%E1%F5%DC%F3%FF%F7%B0%A8%B0%DC%FD%FF%F0%E0%F7%B0%BE%B0%FF%E1%F5%D6%F3%E6%F7%B0%A8%B0%D4%F7%F1%FA%F3%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%B0%A8%B0%D6%F7%E1%F1%F3%E0%F5%F3%E0%B0%BE%B0%FF%E1%F5%DE%FB%E1%E6%B0%A8%B0%FE%FB%E1%E6%F3%CD%F6%F7%CD%F1%FD%E6%F7%F8%FD%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%E1%B0%A8%B0%E2%E7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%B0%A8%B0%E2%E7%FC%E6%FD%B0%BE%B0%FF%E1%F5%C0%F7%F0%FD%FD%E6%B0%A8%B0%C0%F7%FB%FC%FB%F1%FB%F3%E0%B0%BE%B0%FF%E1%F5%D6%F7%FE%F7%E6%F7%B0%A8%B0-%C1%F7%F5%E7%E0%FD%B2%E3%E7%F7%B2%F6%F7%E1%F7%F3%B2%F0%FD%E0%E0%F3%E0%B2%E6%FD%F6%FD%E1%B2%FE%FD%E1%B2%F1%F3%FF%E2%FD%E1%B2%F6%F7%FE%B2%F4%FD%E0%FF%E7%FE%F3%E0%FB%FD%AD%B0%EF%EF</div><div class="listacotejo-bns js-hidden">Navegador incompatible</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1773869674571-6kyz5vjsd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos y descarga</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1773869674571-6kyz5vjsd</odePageId>
+      <odeBlockId>block-1773869729640-8nvpku75p</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1773869674571-6kyz5vjsd</odePageId>
+          <odeBlockId>block-1773869729640-8nvpku75p</odeBlockId>
+          <odeIdeviceId>idevice-1773869729634-qyi8x599g</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Nuestra aventura en el Bosque Encantado 4D</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Carmen María Moreno Santiago</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>ex">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.0-beta2">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<title>Nuestra aventura en el Bosque Encantado 4D</title>
+<link rel="icon" type="image/x-icon" href="libs/favicon.ico">
+<meta name="description" content="Proyecto digital para que el alumnado de primaria cree una revista interactiva sobre el viaje al Bosque Encantado 4D.
+Los alumnos organizarán información, redactarán itinerarios, crearán mapas, fotos, collages y mini-reportajes, e incluirán vocabulario en inglés.
+El proyecto fomenta creatividad, competencias digitales, lingüísticas y trabajo colaborativo, y sirve de referencia para otros docentes.">
+<script>document.querySelector("html").classList.add("js");</script><script src="libs/jquery/jquery.min.js"> </script><script src="libs/common_i18n.js"> </script><script src="libs/common.js"> </script><script src="libs/exe_export.js"> </script><script src="libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="libs/bootstrap/bootstrap.min.css">
+<script src="idevices/text/text.js"></script><link rel="stylesheet" href="idevices/text/text.css">
+<script src="idevices/image-gallery/image-gallery.js"></script><link rel="stylesheet" href="idevices/image-gallery/image-gallery.css">
+<script src="idevices/image-gallery/simple-lightbox.min.js"></script><link rel="stylesheet" href="idevices/image-gallery/simple-lightbox.min.css">
+<script src="libs/exe_lightbox/exe_lightbox.js"> </script>
+<link rel="stylesheet" href="libs/exe_lightbox/exe_lightbox.css">
+<link rel="stylesheet" href="content/css/base.css"><script src="theme/style.js"> </script><link rel="stylesheet" href="theme/style.css">
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"> <nav id="siteNav">
+<ul>
+<li class="active"> <a href="index.html" class="active main-node no-ch">Introducción</a>
+</li>
+<li> <a href="html/seguridad-y-uso-responsable-de-internet.html" class="no-ch">Seguridad y uso responsable de internet</a>
+</li>
+<li> <a href="html/producto-final-nuestra-revista-digital.html" class="no-ch">Producto final: Nuestra revista digital</a>
+</li>
+<li> <a href="html/recursos-para-aprender-y-crear.html" class="no-ch">Recursos para aprender y crear</a>
+</li>
+<li> <a href="html/criterios-de-evaluacion.html" class="no-ch">Criterios de evaluación</a>
+</li>
+<li> <a href="html/linea-temporal.html" class="no-ch">Línea temporal</a>
+</li>
+<li> <a href="html/evaluacion-del-proyecto.html" class="no-ch">Evaluación del proyecto</a>
+</li>
+<li> <a href="html/creditos-y-descarga.html" class="no-ch">Créditos y descarga</a>
+</li>
+</ul>
+</nav><main id="4c8f7da0-0160-45c8-a059-7cbfb4c61098" class="page"> 
+<header class="main-header">
+<div class="package-header"><h1 class="package-title">Nuestra aventura en el Bosque Encantado 4D</h1>
+<p class="package-subtitle">revista digital, primaria, creatividad, Canva, Bosque Encantado</p></div>
+<div class="page-header"><h2 class="page-title">Introducción</h2></div>
+</header><div id="page-content-4c8f7da0-0160-45c8-a059-7cbfb4c61098" class="page-content">
+<article id="block-1773866449443-e6gposwyo" class="box">
+<header class="box-head no-icon">
+<h1 class="box-title">Texto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1773866449440-h1upz8wnb" class="idevice_node text" data-idevice-path="idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1773866449440-h1upz8wnb&quot;}">
+<div class="exe-text"><div class="exe-text-template">
+    <p>🌳 ¡Bienvenidos a Nuestra Aventura en el Bosque Encantado 4D!  </p>
+<p>En este proyecto te convertirás en un auténtico explorador digital 🧭✨.  <br />Tu misión será crear una **revista digital interactiva** sobre nuestro viaje al Bosque Encantado 4D.  </p>
+<p>Objetivos:  <br />- Desarrollar creatividad y habilidades digitales.  <br />- Trabajar contenidos de lengua, matemáticas e inglés de forma divertida.  <br />- Fomentar la autonomía y el trabajo en equipo.  </p>
+</div></div>
+</div>
+</div>
+</article><article id="block-1773866509529-5yqe05052" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="theme/icons/suitcase.png" alt="">
+</div>
+<h1 class="box-title">Galería de imágenes</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1773866509525-vgxapztuy" class="idevice_node image-gallery" data-idevice-path="idevices/image-gallery/" data-idevice-type="image-gallery" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1773866509525-vgxapztuy&quot;,&quot;img_0&quot;:{&quot;img&quot;:&quot;content/resources/bosquepixabay.jpg&quot;,&quot;thumbnail&quot;:&quot;content/resources/bosquepixabay.jpg&quot;,&quot;title&quot;:&quot;&quot;,&quot;linktitle&quot;:&quot;&quot;,&quot;author&quot;:&quot;&quot;,&quot;linkauthor&quot;:&quot;&quot;,&quot;license&quot;:&quot;&quot;}}" data-idevice-template="image-gallery.html">
+<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1773866509525-vgxapztuy" title="" href="content/resources/bosquepixabay.jpg" class="imageLink">  <div class="imageElement">   <img src="content/resources/bosquepixabay.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<span class="nav-button nav-button-left" aria-hidden="true"><span>Anterior</span></span>
+<a href="html/seguridad-y-uso-responsable-de-internet.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc cc-by-sa"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">creative commons: attribution - share alike 4.0 (BY-SA)</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(nueva ventana)</span></span></a></p>
+</body>
+</html>
